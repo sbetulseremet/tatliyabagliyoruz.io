@@ -38,7 +38,7 @@ button:hover, .buton:hover { background: #822e5b; }
 .sayilar span { font-size: 14px; color: #6b5a63; }
 
 .kartlar { display: flex; flex-wrap: wrap; gap: 20px; }
-.kart { width: 31%; padding: 22px; text-decoration: none; }
+.kart { display: block; width: 27%; padding: 22px; text-decoration: none; }
 .kart h3 { margin: 0 0 8px; font-size: 20px; }
 .kart p { margin: 0; font-size: 15px; color: #6b5a63; }
 
@@ -50,7 +50,7 @@ button:hover, .buton:hover { background: #822e5b; }
 
 .kutu { padding: 24px; }
 .kutu label { display: block; margin: 16px 0 4px; font-size: 14px; font-weight: bold; }
-.kutu input[type="text"] { flex: 1; padding: 9px 12px; border: 1px solid #d9c8ce; border-radius: 6px; font: inherit; }
+.satir input { flex: 1; padding: 9px 12px; border: 1px solid #d9c8ce; border-radius: 6px; font: inherit; }
 .satir { display: flex; gap: 10px; }
 .liste-kutusu { list-style: none; padding: 0; }
 .liste-kutusu li { background: #fbf6ee; border-left: 4px solid #a23b72; margin-bottom: 8px; padding: 8px 12px; }
@@ -62,26 +62,26 @@ button:hover, .buton:hover { background: #822e5b; }
 .tarif { display: flex; flex-wrap: wrap; overflow: hidden; margin-bottom: 28px; }
 .tarif-foto { width: 36%; }
 .tarif-foto img { width: 100%; height: 100%; object-fit: cover; }
-.tarif-yazi { width: 64%; padding: 24px 28px; }
+.tarif-yazi { width: 57%; padding: 24px 28px; }
 .tarif-yazi h2 { margin: 0 0 4px; font-size: 28px; }
 .sure { margin: 0; font-size: 14px; color: #857079; }
 
 .galeri { display: flex; flex-wrap: wrap; gap: 20px; }
 .foto-kart { width: 31%; overflow: hidden; }
-.foto-kart img { width: 100%; height: 200px; object-fit: cover; }
+.foto-kart img { width: 100%; height: 200px; object-fit: cover; object-position: center; }
 .foto-kart .foto-yazi { margin: 0; padding: 12px; text-align: center; font-family: Georgia, "Times New Roman", serif; color: #4a2545; }
 
 .iki-sutun { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 24px; }
-.iki-sutun .kutu { width: 47%; }
+.iki-sutun .kutu { width: 43%; }
 .detay { padding: 12px 14px; background: #fbf6ee; border-left: 4px solid #a23b72; }
 
 .form label { display: block; margin: 14px 0 4px; font-size: 14px; font-weight: bold; }
-.form input, .form textarea { width: 100%; padding: 10px 12px; border: 1px solid #d9c8ce; border-radius: 6px; font: inherit; }
-.form button { width: 100%; margin-top: 16px; }
+.alan { border: 1px solid #d9c8ce; border-radius: 6px; padding: 0 12px; background: #fff; }
+.alan input, .alan textarea { display: block; width: 100%; padding: 10px 0; border: 0; background: transparent; font: inherit; }
+.form button { width: 100%; margin-top: 16px; padding: 10px 0; }
 .sonuc { margin: 14px 0 0; font-weight: bold; }
 .sonuc.hata { color: #b3261e; }
 .sonuc.basarili { color: #2e7d32; }
-
 .alt-bilgi { background: #4a2545; color: #f3e6ef; text-align: center; font-size: 14px; padding: 22px 20px; margin-top: 20px; }
 
 .koyu { background: #241722; color: #f3e6ef; }
@@ -91,14 +91,18 @@ button:hover, .buton:hover { background: #822e5b; }
 .koyu .ana-menu a.aktif, .koyu .sayilar strong { color: #ffb703; }
 .koyu .giris, .koyu .soluk, .koyu .sayfa-baslik p, .koyu .kart p, .koyu .sure, .koyu .sayilar span { color: #cdb9c6; }
 .koyu .kutu, .koyu .kart, .koyu .tarif, .koyu .foto-kart, .koyu .sayilar div { background: #33222f; border-color: #4a3345; }
+.koyu .kategori { background: #33222f; border-color: #4a3345; }
+.koyu .kategori p { color: #cdb9c6; }
 .koyu .sayfa-baslik { background: #2d1c29; border-color: #4a3345; }
 .koyu .liste-kutusu li, .koyu .detay { background: #241722; }
+.koyu .alan { background: #241722; border-color: #5a4055; }
 .koyu input, .koyu textarea { background: #241722; color: #f3e6ef; border-color: #5a4055; }
 
-@media (max-width: 700px) {
+@media (max-width: 1024px) {
   h1 { font-size: 30px; }
   .ust-icerik { flex-direction: column; }
   .ana-menu { justify-content: center; }
+  .kartlar, .galeri, .tarif, .iki-sutun, .sayilar { display: block; }
   .tanitim-yazi, .tanitim-resim, .sayilar div, .kart, .tarif-foto, .tarif-yazi, .iki-sutun .kutu, .foto-kart { width: 100%; }
-  .tarif-foto img { height: 200px; }
+  .tarif-foto img, .foto-kart img { height: auto; max-height: 440px; }
 }
