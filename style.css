@@ -43,6 +43,12 @@ button:hover, .buton:hover { background: #822e5b; }
 .kart h3 { margin: 0 0 8px; font-size: 20px; }
 .kart p { margin: 0; font-size: 15px; color: #6b5a63; }
 
+.kategori-bolum { padding-top: 0; }
+.kategoriler { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.kategori { padding: 18px 20px; border: 1px solid #eadfd4; border-radius: 12px; background: #fff; }
+.kategori h3 { margin: 0; font-size: 19px; }
+.kategori p { margin: 2px 0 0; font-size: 13px; color: #6b5a63; }
+
 .kutu { padding: 24px; }
 .kutu label { display: block; margin: 16px 0 4px; font-size: 14px; font-weight: bold; }
 .kutu input[type="text"] { flex: 1; padding: 9px 12px; border: 1px solid #d9c8ce; border-radius: 6px; font: inherit; }
