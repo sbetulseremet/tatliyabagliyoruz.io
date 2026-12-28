@@ -76,8 +76,7 @@ button:hover, .buton:hover { background: #822e5b; }
 .detay { padding: 12px 14px; background: #fbf6ee; border-left: 4px solid #a23b72; }
 
 .form label { display: block; margin: 14px 0 4px; font-size: 14px; font-weight: bold; }
-.alan { border: 1px solid #d9c8ce; border-radius: 6px; padding: 0 12px; background: #fff; }
-.alan input, .alan textarea { display: block; width: 100%; padding: 10px 0; border: 0; background: transparent; font: inherit; }
+.form input, .form textarea { box-sizing: border-box; width: 100%; padding: 10px 12px; border: 1px solid #d9c8ce; border-radius: 6px; font: inherit; }
 .form button { width: 100%; margin-top: 16px; padding: 10px 0; }
 .sonuc { margin: 14px 0 0; font-weight: bold; }
 .sonuc.hata { color: #b3261e; }
@@ -95,7 +94,6 @@ button:hover, .buton:hover { background: #822e5b; }
 .koyu .kategori p { color: #cdb9c6; }
 .koyu .sayfa-baslik { background: #2d1c29; border-color: #4a3345; }
 .koyu .liste-kutusu li, .koyu .detay { background: #241722; }
-.koyu .alan { background: #241722; border-color: #5a4055; }
 .koyu input, .koyu textarea { background: #241722; color: #f3e6ef; border-color: #5a4055; }
 
 @media (max-width: 700px) {
