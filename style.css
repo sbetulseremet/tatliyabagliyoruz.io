@@ -62,7 +62,7 @@ button:hover, .buton:hover { background: #822e5b; }
 .tarif { display: flex; flex-wrap: wrap; overflow: hidden; margin-bottom: 28px; }
 .tarif-foto { width: 36%; }
 .tarif-foto img { width: 100%; height: 100%; object-fit: cover; }
-.tarif-yazi { width: 57%; padding: 24px 28px; }
+.tarif-yazi { box-sizing: border-box; width: 64%; padding: 24px 28px; }
 .tarif-yazi h2 { margin: 0 0 4px; font-size: 28px; }
 .sure { margin: 0; font-size: 14px; color: #857079; }
 
