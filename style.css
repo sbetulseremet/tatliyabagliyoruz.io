@@ -98,11 +98,10 @@ button:hover, .buton:hover { background: #822e5b; }
 .koyu .alan { background: #241722; border-color: #5a4055; }
 .koyu input, .koyu textarea { background: #241722; color: #f3e6ef; border-color: #5a4055; }
 
-@media (max-width: 1024px) {
+@media (max-width: 700px) {
   h1 { font-size: 30px; }
   .ust-icerik { flex-direction: column; }
   .ana-menu { justify-content: center; }
-  .kartlar, .galeri, .tarif, .iki-sutun, .sayilar { display: block; }
   .tanitim-yazi, .tanitim-resim, .sayilar div, .kart, .tarif-foto, .tarif-yazi, .iki-sutun .kutu, .foto-kart { width: 100%; }
-  .tarif-foto img, .foto-kart img { height: auto; max-height: 440px; }
+  .tarif-foto img { height: 200px; }
 }
