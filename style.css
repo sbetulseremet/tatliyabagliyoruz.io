@@ -98,5 +98,5 @@ button:hover, .buton:hover { background: #822e5b; }
   .ust-icerik { flex-direction: column; }
   .ana-menu { justify-content: center; }
   .tanitim-yazi, .tanitim-resim, .sayilar div, .kart, .tarif-foto, .tarif-yazi, .iki-sutun .kutu, .foto-kart { width: 100%; }
-  .tarif-foto img { height: 300px; }
+  .tarif-foto img { height: 330px; }
 }
