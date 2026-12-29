@@ -10,7 +10,7 @@ img { max-width: 100%; display: block; }
 .sayfa { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
 .bolum { padding: 35px 0; }
 .etiket { margin: 0; font-size: 13px; font-weight: bold; color: #a23b72; }
-.kutu, .kart, .tarif, .foto-kart, .sayilar div { background: #fff; border: 1px solid #eadfd4; border-radius: 12px; }
+.kutu, .kart, .tarif, .foto-kart, .sayilar div, .kategori { background: #fff; border: 1px solid #eadfd4; border-radius: 12px; }
 
 button, .buton { display: inline-block; background: #a23b72; color: #fff; border: 0; border-radius: 6px; padding: 10px 18px; font: inherit; font-weight: bold; text-decoration: none; cursor: pointer; }
 button:hover, .buton:hover { background: #822e5b; }
@@ -44,8 +44,8 @@ button:hover, .buton:hover { background: #822e5b; }
 
 .kategori-bolum { padding-top: 0; }
 .kategoriler { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
-.kategori { padding: 18px 20px; border: 1px solid #eadfd4; border-radius: 12px; background: #fff; }
-.kategori h3 { margin: 0; font-size: 19px; }
+.kategori { padding: 18px 20px; }
+.kategori h3 { margin: 0; }
 .kategori p { margin: 2px 0 0; font-size: 13px; color: #6b5a63; }
 
 .kutu { padding: 24px; }
@@ -75,7 +75,6 @@ button:hover, .buton:hover { background: #822e5b; }
 .iki-sutun .kutu { width: 43%; }
 .detay { padding: 12px 14px; background: #fbf6ee; border-left: 4px solid #a23b72; }
 
-.form label { display: block; margin: 14px 0 4px; font-size: 14px; font-weight: bold; }
 .form input, .form textarea { box-sizing: border-box; width: 100%; padding: 10px 12px; border: 1px solid #d9c8ce; border-radius: 6px; font: inherit; }
 .form button { width: 100%; margin-top: 16px; padding: 10px 0; }
 .sonuc { margin: 14px 0 0; font-weight: bold; }
@@ -88,10 +87,8 @@ button:hover, .buton:hover { background: #822e5b; }
 .koyu a, .koyu .etiket { color: #ff9ecb; }
 .koyu .ana-menu a, .koyu .buton { color: #fff; }
 .koyu .ana-menu a.aktif, .koyu .sayilar strong { color: #ffb703; }
-.koyu .giris, .koyu .soluk, .koyu .sayfa-baslik p, .koyu .kart p, .koyu .sure, .koyu .sayilar span { color: #cdb9c6; }
-.koyu .kutu, .koyu .kart, .koyu .tarif, .koyu .foto-kart, .koyu .sayilar div { background: #33222f; border-color: #4a3345; }
-.koyu .kategori { background: #33222f; border-color: #4a3345; }
-.koyu .kategori p { color: #cdb9c6; }
+.koyu .giris, .koyu .soluk, .koyu .sayfa-baslik p, .koyu .kart p, .koyu .kategori p, .koyu .sure, .koyu .sayilar span { color: #cdb9c6; }
+.koyu .kutu, .koyu .kart, .koyu .tarif, .koyu .foto-kart, .koyu .sayilar div, .koyu .kategori { background: #33222f; border-color: #4a3345; }
 .koyu .sayfa-baslik { background: #2d1c29; border-color: #4a3345; }
 .koyu .liste-kutusu li, .koyu .detay { background: #241722; }
 .koyu input, .koyu textarea { background: #241722; color: #f3e6ef; border-color: #5a4055; }
@@ -101,5 +98,5 @@ button:hover, .buton:hover { background: #822e5b; }
   .ust-icerik { flex-direction: column; }
   .ana-menu { justify-content: center; }
   .tanitim-yazi, .tanitim-resim, .sayilar div, .kart, .tarif-foto, .tarif-yazi, .iki-sutun .kutu, .foto-kart { width: 100%; }
-  .tarif-foto img { height: 200px; }
+  .tarif-foto img { height: 260px; }
 }
